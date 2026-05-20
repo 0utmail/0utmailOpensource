@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 7.5%;
+    --foreground: 0 3% 94%;
+    --card: 0 0% 7.5%;
+    --card-foreground: 0 3% 94%;
+    --popover: 0 0% 7.5%;
+    --popover-foreground: 0 3% 94%;
+    --primary: 0 3% 94%;
+    --primary-foreground: 0 0% 7.5%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 3% 94%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 2% 71%;
+    --accent: 0 0% 10%;
+    --accent-foreground: 0 3% 94%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 3% 94%;
+    --border: 0 2% 71% / 0.2;
+    --input: 0 2% 71% / 0.2;
+    --ring: 0 3% 94%;
+    --radius: 0.125rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-[#B7B1B1]/20;
+  }
+
+  body {
+    @apply bg-[#131010] text-[#F2EDED] antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+}
+
+/* Hide scrollbar but keep functionality (for sidebar nav etc) */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B7B1B130;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B7B1B150;
+}
+
+/* Selection */
+::selection {
+  background: #B7B1B1;
+  color: #131010;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply tracking-tight;
+}
